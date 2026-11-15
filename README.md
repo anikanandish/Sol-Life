@@ -91,6 +91,12 @@ Sol-Life/
 
 ---
 
+## 👩‍💻 Author & Maintainer
+
+Created and developed by **[Anika Nandish](https://github.com/anikanandish)**.
+
+---
+
 ## 📄 License
 
 Open-source and distributed under the [MIT License](LICENSE).
