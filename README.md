@@ -1,4 +1,4 @@
-# TerraSol — Solarpunk Earth 2085 🌿☀️
+# TerraSol — Solarpunk Earth 2085 
 
 An interactive, responsive single-file demonstration website portraying a harmonious Solarpunk future where high technology and vibrant, regenerative nature coexist in symbiosis.
 
@@ -67,7 +67,7 @@ Then navigate to `http://localhost:8000`.
 
 ---
 
-## 📁 Project Structure
+##  Project Structure
 
 ```
 Sol-Life/
